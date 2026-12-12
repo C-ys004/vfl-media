@@ -1,0 +1,58 @@
+[
+  {
+    "idx": 1,
+    "video": "视频.mp4",
+    "videoCdn": "v1.mp4",
+    "ref": "紫瓶海报圆形导头.png",
+    "refCdn": "r1.png"
+  },
+  {
+    "idx": 2,
+    "video": "视频3.mp4",
+    "videoCdn": "v2.mp4",
+    "ref": "紫瓶六边形舱海报.png",
+    "refCdn": "r2.png"
+  },
+  {
+    "idx": 3,
+    "video": "视频4.mp4",
+    "videoCdn": "v3.mp4",
+    "ref": "维珂岚产品创作 (1).png",
+    "refCdn": "r3.png"
+  },
+  {
+    "idx": 4,
+    "video": "视频5.mp4",
+    "videoCdn": "v4.mp4",
+    "ref": "维珂岚产品创作 (2).png",
+    "refCdn": "r4.png"
+  },
+  {
+    "idx": 5,
+    "video": "视频6.mp4",
+    "videoCdn": "v5.mp4",
+    "ref": "紫调精华泡泡.png",
+    "refCdn": "r5.png"
+  },
+  {
+    "idx": 6,
+    "video": "视频7.mp4",
+    "videoCdn": "v6.mp4",
+    "ref": "紫调分子结构1.png",
+    "refCdn": "r6.png"
+  },
+  {
+    "idx": 7,
+    "video": "视频8.mp4",
+    "videoCdn": "v7.mp4",
+    "ref": "维珂岚产品创作 (3).png",
+    "refCdn": "r7.png"
+  },
+  {
+    "idx": 8,
+    "video": "视频9.mp4",
+    "videoCdn": "v8.mp4",
+    "ref": "维珂岚产品创作 (4).png",
+    "refCdn": "r8.png"
+  }
+]
